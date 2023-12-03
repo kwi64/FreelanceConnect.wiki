@@ -1,5 +1,5 @@
 # Iteration 2 
-#### Use Case diagram for Manage Profile
+#### Use Case Diagram For Manage Profile
 ![Manage Profile Use Case](https://github.com/kwi64/FreelanceConnect/assets/119333563/d75e6d49-80fa-47a8-829b-d3cc268b5d17)
 
 After a user has logged in, they are able to:
