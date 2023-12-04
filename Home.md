@@ -7,6 +7,6 @@ This project was developed by a team of 3.
 2. Kithmal Wimalaratne (300371764)
 3. Brent Gascon (300321127)
 
-In the iteration pages you find the user stories each of us worked on.
+In the iteration pages you will find the user stories each of us worked on.
 
 
