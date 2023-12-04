@@ -11,11 +11,11 @@
 
 ### Jack
 1. What did I do since the last time we met
-* 
+* Started work on user profile
 2. What I am going to do before the next time we meet 
-* 
+* Try to finish the creation of a user profile
 3. What am I struggling with.
-* 
+* Databases, especially joining tables
 
 
 ### Brent
@@ -40,11 +40,11 @@
 
 ### Jack
 1. What did I do since the last time we met
-*  
+*  Implemented UserProfile and joined the users and user_info tables
 2. What I am going to do before the next time we meet 
-*  
+*  Create a work experiences table, be able to add and delete this table, also finish updating profile info
 3. What am I struggling with.
-*  
+*  Working with the database is still confusing to me 
 
 
 ### Brent
