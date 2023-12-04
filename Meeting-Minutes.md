@@ -1,6 +1,6 @@
 # Iteration 1
 
-#### Kithmal
+### Kithmal
 1. What did I do since the last time we met
 * Researched on spring security
 2. What I am going to do before the next time we meet 
@@ -9,7 +9,7 @@
 * Customizing spring security. For this I will continue to do a bit more research
 
 
-#### Jack
+### Jack
 1. What did I do since the last time we met
 * 
 2. What I am going to do before the next time we meet 
@@ -18,7 +18,7 @@
 * 
 
 
-#### Brent
+### Brent
 1. What did I do since the last time we met
 * 
 2. What I am going to do before the next time we meet 
@@ -29,7 +29,7 @@
 
 # Iteration 2
 
-#### Kithmal
+### Kithmal
 1. What did I do since the last time we met
 * Implemented the theme for the app, login/logout and navigation functionality.
 2. What I am going to do before the next time we meet 
@@ -38,7 +38,7 @@
 * Validating form submission when it comes to lists of objects
 
 
-#### Jack
+### Jack
 1. What did I do since the last time we met
 * 
 2. What I am going to do before the next time we meet 
@@ -47,7 +47,7 @@
 * 
 
 
-#### Brent
+### Brent
 1. What did I do since the last time we met
 * 
 2. What I am going to do before the next time we meet 
