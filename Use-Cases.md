@@ -40,3 +40,17 @@ After a user has logged in, they are able to:
 3. Add Work Experiences.
 4. Delete their account. 
 5. Delete their work experiences
+
+
+***
+
+### Use Case Diagram For Freelancer Job Apply
+![Use Case diagram for Freelancer Apply For Job](https://github.com/kwi64/FreelanceConnect/blob/07eb044ce6c19dfdeaff471deafe9e9bd092aacf/src/main/resources/static/img/ApplyForJobUseCase.png)
+
+1. Select job posting
+2. Go to apply to fill application information
+3. Upload resume and write Cover letter
+4. Submit
+
+***
+
