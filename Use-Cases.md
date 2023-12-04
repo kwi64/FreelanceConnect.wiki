@@ -6,11 +6,17 @@
 2. Choose account type (Freelancer or Employer)
 3. Click on register
 
+***
+
+
 ### Use Case Diagram For User Login
 ![Use Case diagram for User Login](https://github.com/kwi64/FreelanceConnect/blob/90c9da4db1cc0c53dc6e76c45a227fe80125d7d0/src/main/resources/static/img/UserLoginUseCase.png)
 
 1. User fill their email, password
 2. Log in
+
+***
+
 
 ### Use Case Diagram For User Navigation
 ![Use Case diagram for User Navigation](https://github.com/kwi64/FreelanceConnect/blob/0c5f82364e51508bf6c2a9cd25514db2a9e381be/src/main/resources/static/img/UserNavigationUseCase.png)
@@ -20,6 +26,9 @@
 3. As Freelancer: Navigate to 'My Profile' to manage user profile
 4. As Employer: Navigate to 'My Job Postings' to see job postings created by the logged in Employer and View applications received from Freelancers
 4. As Employer: Navigate to 'New Job Posting' to create a new job posting 
+
+***
+
 
 # Iteration 2 
 #### Use Case Diagram For Manage Profile
