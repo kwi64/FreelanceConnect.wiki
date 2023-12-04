@@ -2,6 +2,6 @@
 
 |Person|User Stories|Points|
 |--|--|--|
-| Kithmal |* Register \ * Login/Logout \ * Employer & Freelancer Navigation | 3 |
+| Kithmal |* Register <br/> * Login/Logout <br> * Employer & Freelancer Navigation | 3 |
 
 
