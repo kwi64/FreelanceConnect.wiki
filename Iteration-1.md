@@ -2,6 +2,8 @@
 
 |Person|User Stories|Points|
 |--|--|--|
-| Kithmal |* Register \\ * Login/Logout \\ * Employer & Freelancer Navigation | 3 |
+| Kithmal | * Register \\ * Login/Logout \\ * Employer & Freelancer Navigation | 3 |
+| Jack | * Freelancer create profile | 4 |
+| Brent | * Manage job postings | 3 |
 
 
