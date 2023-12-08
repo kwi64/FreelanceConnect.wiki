@@ -1,5 +1,6 @@
 # Kithmal
 <img width="90" alt="signw" src="https://github.com/kwi64/FreelanceConnect/assets/145404367/8d73b689-102a-4b0c-b0f8-87e5ddaa179e">
+<img width="132" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/assets/145404367/fb33deb8-254d-49ea-97b8-5f9a891def31">
 
 ## Employer Registration Test
 ### Description
