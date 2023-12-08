@@ -4,13 +4,13 @@
 |Test|Description|Expected Result|Tested By|Verified By|Pass/Fail|Date/Time|Signature|
 
 #### Test
-Employer Registration
+## Employer Registration
 #### Description
-Tests for Employer Registration
+* Tests for Employer Registration
 #### Expected Result
 New employer should be created. <br/> * A message called 'Account successfully created!. Please log in!' should be displayed in Login Page
 #### Tested By
-|Kithmal| 
+Kithmal 
 #### Verified By
 -VerifiedByName- 
 #### Pass/Fail
@@ -18,7 +18,10 @@ New employer should be created. <br/> * A message called 'Account successfully c
 #### Date/Time
 * Tested At: 08-12-2023 2.22AM <br/> * Verified At: 
 #### Signature
-| -Signature- |
+-Signature-
+***
+
+
 
 |Freelancer Registration|Tests for Freelancer Registration|* New freelancer should be created. <br/> * A message called 'Account successfully created!. Please log in!' should be displayed in Login Page|Kithmal| -VerifiedByName- |Pass|* Tested At: 08-12-2023 2.35AM <br/> * Verified At: | -Signature- |
 
