@@ -85,3 +85,73 @@ Tested At: 08-12-2023 2.40AM <br/> Verified At:
 ### Signature
 -Signature-
 ***
+
+# Jack
+
+## Delete Profile Test
+### Description
+Testing for the deletion of a profile
+### Expected Result
+New freelancer account should be created, and then deleted. <br/> The test checks the database for existence of the account at creation and deletion.
+### Tested By
+Jack
+### Verified By
+-VerifiedByName- 
+### Pass/Fail
+Pass
+### Date/Time
+Tested At: 07-12-2023 3:07PM <br/> Verified At: 
+### Signature
+-Signature-
+***
+
+## Create and Delete Work Experience Test
+### Description
+Testing for the creation and deletion of WorkExperience
+### Expected Result
+Two new work experiences are created then one is deleted. <br/> The test checks the database for existence of the work experiences at creation and deletion.
+### Tested By
+Jack
+### Verified By
+-VerifiedByName- 
+### Pass/Fail
+Pass
+### Date/Time
+Tested At: 07-12-2023 3:22PM <br/> Verified At: 
+### Signature
+-Signature-
+***
+
+## Edit Profile Test
+### Description
+Testing if edit profile works correctly
+### Expected Result
+After editing info the following information should be displayed in the manage-profile page
+<br>
+Name: Jack
+<br>
+Email: freelancer@connect.com
+<br>
+Address 1: My House
+<br>
+Address 2:
+<br>
+City: Vancouver
+<br>
+Province: BC
+<br>
+Country: Canada
+<br>
+Skills: Java, Selenium, Coding
+
+### Tested By
+Jack
+### Verified By
+-VerifiedByName- 
+### Pass/Fail
+Pass
+### Date/Time
+Tested At: 06-12-2023 10:38PM <br/> Verified At: 
+### Signature
+-Signature-
+***
