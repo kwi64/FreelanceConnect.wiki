@@ -10,7 +10,7 @@ Kithmal
 ### Verified By
 -VerifiedByName- 
 ### Pass/Fail
-|Pass|
+Pass
 ### Date/Time
 Tested At: 08-12-2023 2.22AM <br/> Verified At: 
 ### Signature
@@ -27,9 +27,9 @@ Kithmal
 ### Verified By
 -VerifiedByName- 
 ### Pass/Fail
-|Pass|
+Pass
 ### Date/Time
-Tested At: 08-12-2023 2.35AM <br/> * Verified At:
+Tested At: 08-12-2023 2.35AM <br/> Verified At:
 ### Signature
 -Signature-
 ***
@@ -45,9 +45,9 @@ Kithmal
 ### Verified By
 -VerifiedByName- 
 ### Pass/Fail
-|Pass|
+Pass
 ### Date/Time
-Tested At: 08-12-2023 2.35AM <br/> * Verified At:
+Tested At: 08-12-2023 2.35AM <br/> Verified At:
 ### Signature
 -Signature-
 ***
@@ -62,9 +62,9 @@ Kithmal
 ### Verified By
 -VerifiedByName- 
 ### Pass/Fail
-|Pass|
+Pass
 ### Date/Time
-Tested At: 08-12-2023 2.40AM <br/> * Verified At:
+Tested At: 08-12-2023 2.40AM <br/> Verified At:
 ### Signature
 -Signature-
 ***
@@ -79,7 +79,7 @@ Kithmal
 ### Verified By
 -VerifiedByName- 
 ### Pass/Fail
-|Pass|
+Pass
 ### Date/Time
 Tested At: 08-12-2023 2.40AM <br/> Verified At:
 ### Signature
