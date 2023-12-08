@@ -3,9 +3,9 @@
 
 |Test|Description|Expected Result|Tested By|Verified By|Pass/Fail|Date/Time|Signature|
 
-#### Test
-## Employer Registration
-#### Description
+**Test**
+Employer Registration
+**Description**
 * Tests for Employer Registration
 #### Expected Result
 New employer should be created. <br/> * A message called 'Account successfully created!. Please log in!' should be displayed in Login Page
