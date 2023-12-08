@@ -1,10 +1,6 @@
 # Kithmal
 
-
-|Test|Description|Expected Result|Tested By|Verified By|Pass/Fail|Date/Time|Signature|
-
-### Test
-Employer Registration
+## Employer Registration Test
 ### Description
 Tests for Employer Registration
 ### Expected Result
