@@ -102,7 +102,8 @@ Pass
 ### Date/Time
 Tested At: 07-12-2023 3:07PM <br/> Verified At: 08-12-2023 9.10PM
 ### Signature
-<img width="90" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
+<img width="80" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
+
 ***
 
 ## Create and Delete Work Experience Test
