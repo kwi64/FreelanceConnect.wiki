@@ -100,7 +100,7 @@ Kithmal
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 07-12-2023 3:07PM <br/> Verified At: 08-12-2023 9.10PM
+Tested At: 07-12-2023 3:07PM <br/> Verified At: 08-12-2023 9.05PM
 ### Signature
 <img width="80" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
 
@@ -118,7 +118,7 @@ Kithmal
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 07-12-2023 3:22PM <br/> Verified At: 
+Tested At: 07-12-2023 3:22PM <br/> Verified At: 08-12-2023 09:10PM
 ### Signature
 <img width="80" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
 
@@ -153,7 +153,7 @@ Kithmal
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 06-12-2023 10:38PM <br/> Verified At: 08-12-2023 9:13PM
+Tested At: 06-12-2023 10:38PM <br/> Verified At: 08-12-2023 9:14PM
 ### Signature
 <img width="80" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
 
@@ -169,13 +169,15 @@ New Job
 ### Tested By
 Brent
 ### Verified By
--VerifiedByName- 
+Kithmal 
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 8:51M <br/> Verified At: 
+Tested At: 08-12-2023 8:51M <br/> Verified At: 08-12-2023 09:20PM
 ### Signature
--Signature-
+<img width="80" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
+
+***
 
 ## View Application
 ### Description
@@ -185,11 +187,13 @@ When the sample Job Posting's view Application page is opened, the created sampl
 ### Tested By
 Brent
 ### Verified By
--VerifiedByName- 
+Kithmal 
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 8:54M <br/> Verified At: 
+Tested At: 08-12-2023 8:54M <br/> Verified At: 08-12-2023 09:25PM
 ### Signature
--Signature-
+<img width="80" alt="kithmalSignature" src="https://github.com/kwi64/FreelanceConnect/blob/8e27a75da66b0b1123f45706265d989ff7de0b03/src/main/resources/static/img/kithmalSignature.png">
+
+***
 
