@@ -155,3 +155,37 @@ Tested At: 06-12-2023 10:38PM <br/> Verified At:
 ### Signature
 -Signature-
 ***
+# Brent
+
+## Create Job Posting
+### Description
+Creates a sample Job Posting
+### Expected Result
+New Job 
+### Tested By
+Brent
+### Verified By
+-VerifiedByName- 
+### Pass/Fail
+Pass
+### Date/Time
+Tested At: 08-12-2023 8:51M <br/> Verified At: 
+### Signature
+-Signature-
+
+## View Application
+### Description
+Creates a sample Job Posting then creates a sample job Application for that sample Job Posting. Checks if Job Application displays in the created Job Posting view Applications page.
+### Expected Result
+When the sample Job Posting's view Application page is opened, the created sample Job Application should be displayed.
+### Tested By
+Brent
+### Verified By
+-VerifiedByName- 
+### Pass/Fail
+Pass
+### Date/Time
+Tested At: 08-12-2023 8:54M <br/> Verified At: 
+### Signature
+-Signature-
+
