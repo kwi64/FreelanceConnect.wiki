@@ -8,11 +8,11 @@ New employer should be created. <br/> A message called 'Account successfully cre
 ### Tested By
 Kithmal 
 ### Verified By
--VerifiedByName- 
+Jack
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 2.22AM <br/> Verified At: 
+Tested At: 08-12-2023 2.22AM <br/> Verified At: 08-12-2023 9:23PM
 ### Signature
 -Signature-
 ***
@@ -25,11 +25,11 @@ New freelancer should be created. <br/> A message called 'Account successfully c
 ### Tested By
 Kithmal
 ### Verified By
--VerifiedByName- 
+Jack
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 2.35AM <br/> Verified At:
+Tested At: 08-12-2023 2.35AM <br/> Verified At: 08-12-2023 9:24PM
 ### Signature
 -Signature-
 ***
@@ -43,11 +43,11 @@ Employer should be logged in. <br/> After Log out, the Login Page should be disp
 ### Tested By
 Kithmal
 ### Verified By
--VerifiedByName- 
+Jack
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 2.45AM <br/> Verified At:
+Tested At: 08-12-2023 2.45AM <br/> Verified At: 08-12-2023 9:26PM
 ### Signature
 -Signature-
 ***
@@ -60,11 +60,11 @@ Freelancer should be logged in. <br/> * After Log out, the Login Page should be 
 ### Tested By
 Kithmal
 ### Verified By
--VerifiedByName- 
+Jack
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 2.52AM <br/> Verified At:
+Tested At: 08-12-2023 2.52AM <br/> Verified At: 08-12-2023 9:27PM
 ### Signature
 -Signature-
 ***
@@ -77,11 +77,11 @@ Freelancer should be logged in. <br/> After selecting a job and clicked 'Apply' 
 ### Tested By
 Kithmal
 ### Verified By
--VerifiedByName- 
+Jack
 ### Pass/Fail
 Pass
 ### Date/Time
-Tested At: 08-12-2023 2.58AM <br/> Verified At:
+Tested At: 08-12-2023 2.58AM <br/> Verified At: 08-12-2023 9:30PM
 ### Signature
 -Signature-
 ***
