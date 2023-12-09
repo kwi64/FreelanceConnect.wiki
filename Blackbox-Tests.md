@@ -14,7 +14,7 @@ Pass
 ### Date/Time
 Tested At: 08-12-2023 2.22AM <br/> Verified At: 08-12-2023 9:23PM
 ### Signature
-<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png?raw=true">
+<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png">
 
 
 ## Freelancer Registration Test
@@ -31,7 +31,7 @@ Pass
 ### Date/Time
 Tested At: 08-12-2023 2.35AM <br/> Verified At: 08-12-2023 9:24PM
 ### Signature
-<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png?raw=true">
+<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png">
 
 
 ## Employer Login Logout Test
@@ -48,7 +48,7 @@ Pass
 ### Date/Time
 Tested At: 08-12-2023 2.45AM <br/> Verified At: 08-12-2023 9:26PM
 ### Signature
-<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png?raw=true">
+<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png">
 
 ## Freelancer Login Logout Test
 ### Description
@@ -64,7 +64,7 @@ Pass
 ### Date/Time
 Tested At: 08-12-2023 2.52AM <br/> Verified At: 08-12-2023 9:27PM
 ### Signature
-<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png?raw=true">
+<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png">
 
 ## Freelancer Apply To Job Post Test
 ### Description
@@ -80,7 +80,7 @@ Pass
 ### Date/Time
 Tested At: 08-12-2023 2.58AM <br/> Verified At: 08-12-2023 9:30PM
 ### Signature
-<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png?raw=true">
+<img width="80" alt="JackSignature" src="https://github.com/kwi64/FreelanceConnect/blob/Main/src/main/resources/static/img/JackSignature.png">
 
 # Jack
 
