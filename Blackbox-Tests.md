@@ -1,5 +1,10 @@
 # Video Presentation of Blackbox Tests
 https://www.youtube.com/watch?v=niNdDAug-Bk
+<br>
+Some quick clarifications about the video:
+<br>
+We edited out the switching of the screen share, and some other dead space (mainly eclipse lagging) but the blackbox tests are shown in full. 
+We also noticed after recording that the webcams obstruct the logout button that is being used for a few of the tests. 
 
 
 # Kithmal
