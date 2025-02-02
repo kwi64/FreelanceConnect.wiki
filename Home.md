@@ -9,4 +9,6 @@ This project was developed by a team of 3.
 
 In the iteration pages you will find the user stories each of us worked on.
 
+Feel free to navigate through the wiki page links to the side to get an idea of the project
+
 
